@@ -14,3 +14,7 @@ HW2 from Lijianghai（48/50）
 
 3\. ERA5 的工作非常出彩，多进程批量读取日数据、多维度诊断图（Hovmöller、日循环、风速分布、温湿相关）思路完整，工作量很大。（+2p）
 
+Comments on HW5 from Yali （53/50）
+
+Your solving thoughts are described in detail in pdf.file.Also, excellent analysis and formatting. Good job! (+2p)
+1.2  You consider the impact of time step，Good job! (+1p)
